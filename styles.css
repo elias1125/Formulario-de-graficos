@@ -1,0 +1,77 @@
+/* Fondo general oscuro */
+body {
+    font-family: Arial, sans-serif;
+    background: #0a0a0a; /* negro absoluto */
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Contenedor con borde carmesí */
+.container {
+    width: 80%;
+    max-width: 900px;
+    margin: 40px auto;
+    background: #111; /* negro suave */
+    padding: 25px;
+    border-radius: 12px;
+    border: 2px solid #dc143c; /* carmesí */
+    box-shadow: 0 0 20px rgba(220, 20, 60, 0.4);
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #dc143c;
+}
+
+/* Formulario */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+label {
+    font-weight: bold;
+    color: #dc143c;
+}
+
+/* Inputs y select estilos */
+input, select {
+    padding: 10px;
+    font-size: 16px;
+    background: #1a1a1a;
+    color: white;
+    border: 1px solid #dc143c;
+    border-radius: 5px;
+}
+
+input::placeholder {
+    color: #888;
+}
+
+/* Botón */
+button {
+    padding: 12px;
+    font-size: 16px;
+    background: #dc143c; /* carmesí */
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #a50f30;
+    transform: scale(1.03);
+}
+
+.chart-container {
+    width: 100%;
+    height: 400px;
+}
